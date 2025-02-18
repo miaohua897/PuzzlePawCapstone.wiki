@@ -1,6 +1,6 @@
 home page
 
-<img width="576" alt="Screenshot 2025-02-18 at 10 34 46 AM" src="https://github.com/user-attachments/assets/a29ae105-383f-4124-b45d-bf3d5bef081a" />
+<img width="472" alt="Screenshot 2025-02-18 at 10 36 33 AM" src="https://github.com/user-attachments/assets/0ffa6dbc-9a8b-4187-a904-6ad4c254c5b0" />
 
 user's dogs page
 
