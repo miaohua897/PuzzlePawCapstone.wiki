@@ -8,10 +8,11 @@
 
 # create a dog
 
+<img width="259" alt="Screenshot 2025-02-19 at 8 10 29 AM" src="https://github.com/user-attachments/assets/eb715952-77d9-485a-8a21-7c580bb2ff02" />
+
 # update a dog
 
-<img width="562" alt="Screenshot 2025-02-19 at 8 09 32 AM" src="https://github.com/user-attachments/assets/ef142020-41fa-4681-9af2-adcff9edd5dc" />
-
+<img width="255" alt="Screenshot 2025-02-19 at 8 10 38 AM" src="https://github.com/user-attachments/assets/79063916-3523-411e-bf33-22f9e60002b2" />
 
 # delete a dog
 
