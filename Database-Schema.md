@@ -1,5 +1,4 @@
 
 Database Schema
 
-
-<img width="699" alt="Screenshot 2025-02-18 at 3 01 59 PM" src="https://github.com/user-attachments/assets/757049ca-3cbb-4d5b-a376-2f70892fd27c" />
+<img width="859" alt="Screenshot 2025-02-19 at 8 07 48 AM" src="https://github.com/user-attachments/assets/09871018-7bf8-481b-b0b4-5ac7656556a3" />
