@@ -4,7 +4,7 @@
 
 # user's dogs page
 
-<img width="506" alt="Screenshot 2025-02-18 at 10 27 47 AM" src="https://github.com/user-attachments/assets/afff263e-bab2-4249-9c62-a9441b6064a2" />
+<img width="605" alt="Screenshot 2025-02-25 at 2 50 31 AM" src="https://github.com/user-attachments/assets/154e5dbd-bd4d-4d7b-aacb-9372d5159a04" />
 
 # create a dog
 
