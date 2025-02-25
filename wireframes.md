@@ -20,7 +20,7 @@
 
 # user's image page
 
-<img width="547" alt="Screenshot 2025-02-18 at 10 30 13 AM" src="https://github.com/user-attachments/assets/9aba3479-b8c7-443b-a6c4-0ecac182c891" />
+<img width="691" alt="Screenshot 2025-02-25 at 2 48 22 AM" src="https://github.com/user-attachments/assets/01d0b04f-8f96-481a-8e05-9e1383ed6fc4" />
 
 # create an image
 
