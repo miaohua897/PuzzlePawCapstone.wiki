@@ -34,15 +34,15 @@ If I log out of my account, I will redirect to the home page so that I can keep 
 
 --------------------------------
 
-# Create a dog  
-As a registered and logged in user, I’d like to post a new dog.  
+# Create a Dog Information  
+As a registered and logged in user, I’d like to post a new dog information.  
  
 When I'm on the /dogs/current page:   
 I can post my dogs’ information.   
 
 --------------------------------
 
-# View my dogs  
+# View Dogs' Information  
 As a registered and logged in user, I want to be able to view all the information of my dogs.   
 
 When I'm on the /dogs/current:   
@@ -50,7 +50,7 @@ I can view all my dogs’ information, and I can navigate to my other dogs if I 
 
 --------------------------------
 
-# Updating my dog  
+# Updating a Dogs' Information 
 As a registered and logged in user, I want to be able to update my dog’s information by clicking the right button.   
 
 When I'm on the /dog/:dog_id pages:   
@@ -58,14 +58,14 @@ I can click "Edit" to make permanent changes to my dogs.
 
 --------------------------------
 
-# Deleting my dog  
+# Deleting a Dog's Information  
 As a registered and logged in user, I’d like to delete my dogs’ information by clicking delete button.  
 When I'm on the /dog/:dog_id,:   
 I can click "Delete" to permanently delete my dog’s information.   
 
 --------------------------------
 
-# Create an image  
+# Create an Image  
 As a registered and logged in user, I’d like to post a new image.   
 
 When I'm on the /images/current page:   
@@ -73,7 +73,7 @@ I can post a new image.
 
 --------------------------------
 
-# View my image  
+# View Images  
 As a registered and logged in user, I want to be able to view all the images that I posted.   
 
 When I'm on the /images/current:   
@@ -81,7 +81,7 @@ I can view all my images’ information.
 
 --------------------------------
 
-# Updating my image  
+# Updating an Image  
 As a registered and logged in user, I want to be able to update my image by clicking the right button.   
 
 When I'm on the /image/:image_id pages:   
@@ -89,11 +89,11 @@ I can click "Edit" to make permanent changes to the image.
 
 --------------------------------
  
-# Deleting my image  
-As a registered and logged in user, I’d like to delete my image’ information by clicking delete button.  
+# Deleting an Image  
+As a registered and logged in user, I’d like to delete an image’ information by clicking delete button.  
 
 When I'm on the /image/:image_id,:   
-I can click "Delete" to permanently delete the image that I posted.    
+I can click "Delete" to permanently delete an image that I posted.    
 
 
 
