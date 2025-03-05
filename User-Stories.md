@@ -30,7 +30,7 @@ As a demo user, I want to visit the website as a guest ,like a normal user, by c
 
 # Logout  
 As a registered and logged in user, I’d like to log out at the navigation bar if I want to log out.   
-If I log out of my account, I will redirect to the home page so that I can keep my information secure.   
+If I log out of my account, I will be navigated to the home page, and my information that stored at the website is secure.   
 
 --------------------------------
 
