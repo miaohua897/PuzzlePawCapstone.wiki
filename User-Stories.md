@@ -1,30 +1,30 @@
 
 # sign up
-As an unregistered user, I'd like to sign up for the website through a sign up form.   
+As an unregistered user, through a sign up form, I'd like to sign up for the website.   
 
 when I am on the /signup page:  
-I'd like to be able to input my username, email and password on a form.  
-I'd like that the website can log me in successfully if I complete a sign-up form.  
+I'd like to be able to input my username, email and password on the sign up form.  
+I'd like that the website can log me in successfully if I complete a sign-up form correctly.  
 
 When I enter invalid data on the sign-up form:  
-I would like the website to inform me why I failed to pass, and repopulate my form with valid entries without needing to refill the input area that I entered valid data.   
+I would like the website to let me know why I failed to pass, and repopulate my form with valid entries, and I don't need to refill the input area that I entered valid data.   
 
 --------------------------------
 
 # Log in 
-As a registered user, I'd like to log in the website through a login form.   
+As a registered user, through a login form, I'd like to log in the website.   
 
 when I’d on the /login page:   
-I would like to able to enter my email and password on a form.  
-I would like that the website could let me log in if I complete a valid login form.   
+I would like to able to enter my email and password on a login form.  
+I would like that if I complete a valid login form, the website could let me log in.   
 
 when I enter invalid data in a login form:  
-I’d like the website to inform me why I fail to pass and repopulate the form with valid data.  
+I’d like the website to let me know why I fail to pass and repopulate the login form with valid data.  
 
 --------------------------------
 
 # demo user  
-As an unregistered user, I want to visit the website as a guest ,like a normal user, by clicking the button that is located with the /login and /signup page.   
+As a demo user, I want to visit the website as a guest ,like a normal user, by clicking the "demo user" button located with the /login and /signup page.   
 
 --------------------------------
 
